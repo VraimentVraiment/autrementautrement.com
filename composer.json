@@ -54,10 +54,5 @@
   "extra": {
     "kirby-cms-path": false,
     "kirby-plugin-path": "storage/plugins"
-  },
-  "repositories": [{
-    "name": "kirby-meta",
-    "type": "vcs",
-    "url": "https://github.com/ShallowRed/kirby-meta"
-  }]
+  }
 }
