@@ -61,8 +61,8 @@ return [
   'languages' => true,
   'languages.detect' => true,
 
-  'tobimori.seo.canonicalBase' => 'https://autrementautrement.com',
-  'tobimori.seo.lang' => 'fr_FR',
+  'shallowred.meta.canonicalBase' => 'https://autrementautrement.com',
+  'shallowred.meta.locale' => 'fr_FR',
 
   'shallowred.navigation-menus' => [
     'menus' => [
