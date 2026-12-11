@@ -1,3 +1,9 @@
+# BEGIN HSTS (2026-12-02)
+<IfModule mod_headers.c>
+Header always set Strict-Transport-Security "max-age=31536000"
+</IfModule>
+# END HSTS
+
 # Kirby .htaccess
 <IfModule mod_rewrite.c>
 RewriteEngine On
@@ -19,6 +25,9 @@ RewriteRule ^(.*)$ /www/$1 [L]
 # Block files and folders beginning with a dot, such as .git
 # except for the .well-known folder, which is used for Let's Encrypt and security.txt
 RewriteRule (^|/)\.(?!well-known\/) index.php [L]
+
+# Block the PHP error logs that the host writes next to the scripts
+RewriteRule (^|/)error_log$ index.php [L]
 
 # Block some website files from being accessed directly
 RewriteRule ^content/(.*) index.php [L]
