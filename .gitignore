@@ -1,7 +1,6 @@
 vendor
 node_modules
 
-composer.lock
 package-lock.json
 
 TODO.md
@@ -37,7 +36,6 @@ vendor
 !.vscode/extensions.json
 !.vscode/settings.json
 
-composer.lock
 package-lock.json
 
 TODO.md

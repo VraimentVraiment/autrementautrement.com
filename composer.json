@@ -40,7 +40,8 @@
     "sylvainjule/footnotes": "^2.0",
     "sylvainjule/matomo": "^2.0.1",
     "vraimentvraiment/kirby-map-post": "^0.1.1",
-    "shallowred/kirby-meta": "^0.1"
+    "shallowred/kirby-meta": "^0.1",
+    "vraimentvraiment/kirby-custom-link": "^0.1.4"
   },
   "require-dev": {
     "squizlabs/php_codesniffer": "^3.10.3"
